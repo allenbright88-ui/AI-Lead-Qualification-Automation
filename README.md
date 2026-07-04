@@ -1,71 +1,74 @@
 # AI-Powered Lead Qualification & Response Automation
 
-> Capstone Project — GrowthPath Digital Consulting
+> End-to-End AI Lead Management & Customer Engagement System
 
-##  What It Does
+## 📌 What It Does
 
-An end-to-end intelligent automation system that 
-eliminates all manual effort in lead management — 
-from first contact to qualification, logging, 
-and team notification.
+An intelligent AI automation system that captures, qualifies, responds to, and routes leads automatically across multiple channels. The platform eliminates repetitive manual work, accelerates response times, and ensures every enquiry is tracked from first contact to team assignment.
 
 ---
 
-##  System Components
+## ⚙️ System Components
 
-### ✅ AI Email Response Workflow
-- Incoming emails trigger an AI agent automatically
-- Agent reads and classifies the enquiry
-- Generates a contextual personalised response
-- Logs every interaction to Google Sheets database
+### 📧 AI Email Response Automation
 
-### ✅ Lead Classification Workflow
-- Extracts lead information from all incoming contacts
-- Classifies each lead by service interest category
-- Determines qualification status using automated logic
-- Updates lead record in Google Sheets in real time
-- Notifies the appropriate team member instantly
+- Incoming enquiries trigger the workflow automatically
+- AI analyzes and classifies each message
+- Personalized responses are generated instantly
+- Every interaction is logged to Google Sheets
 
-### ✅ Telegram AI Chatbot
-- Conversational AI agent integrated with Telegram
-- Engages users in real time and handles enquiries
-- Routes qualified leads through the automation pipeline
+### 🎯 AI Lead Qualification
+
+- Captures lead information from all enquiries
+- Evaluates leads based on predefined qualification criteria
+- Categorizes leads by service interest
+- Updates the CRM automatically
+- Routes qualified leads to the appropriate team member
+
+### 💬 AI Telegram Assistant
+
+- Real-time AI chatbot for customer enquiries
 - Maintains conversation context across messages
+- Answers questions instantly
+- Feeds qualified prospects into the automation workflow
 
-### ✅ Landing Page
-- Built with Lovable as unified lead capture point
-- Feeds all submissions directly into the n8n workflow
-- Connected via webhook for instant processing
+### 🌐 AI Lead Capture Landing Page
 
----
-
-##  Key Outcome
-
-Leads captured, qualified, logged, and actioned 
-with zero manual steps. The system works around 
-the clock without human intervention.
+- Built with Lovable for lead generation
+- Connected directly to n8n via webhook
+- Automatically processes every new submission
+- Eliminates manual data entry
 
 ---
 
-##  Tools Used
+## 📊 Business Impact
 
-- **n8n** — Workflow automation engine
-- **OpenAI** — AI agent and response generation
-- **Telegram Bot API** — Chatbot interface
-- **Google Sheets** — CRM and lead database
+- ✅ Responds to new enquiries instantly
+- ✅ Eliminates manual lead qualification
+- ✅ Reduces response delays and missed opportunities
+- ✅ Centralizes customer interactions and lead tracking
+- ✅ Enables 24/7 AI-powered customer engagement
+
+---
+
+## 🛠️ Tools Used
+
+- **n8n** — Workflow automation
+- **OpenAI** — AI-powered lead qualification and responses
+- **Telegram Bot API** — Conversational AI interface
+- **Google Sheets** — Lead database and CRM
 - **Lovable** — Landing page
-- **Webhook** — Data trigger
-- **JavaScript** — Code nodes
+- **Webhooks** — Real-time data processing
+- **JavaScript** — Workflow logic and automation
 
 ---
 
-##  Workflow Screenshot
+## 📸 Workflow Screenshot
 
 ![Lead Qualification Workflow](./screenshots/workflow.png)
 
 ---
 
-##  Training
+## 🎓 Project Context
 
-Completed as part of AI & Automation training at 
-**TS Academy**
+Developed as a capstone project demonstrating end-to-end AI workflow automation, intelligent lead qualification, and multi-channel customer engagement using modern AI automation tools.
